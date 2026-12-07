@@ -4,7 +4,7 @@
   "repository": "ha_yeelight_dashboard",
   "platform": "gitee",
   "refs": {
-    "refs/heads/main": "7aa8250daf301cabd6945e66f2225b63c4b40289",
+    "refs/heads/main": "88ffaf475b612d7e10d402a6cdb502fb2cf90804",
     "refs/tags/v0.1.0": "42c4f5be334e7812b552995a078b5aff6270f3e6",
     "refs/tags/v0.1.1": "893de8b9f6962f645c87674f8495439e1e75ef70",
     "refs/tags/v0.1.2": "0ac680b5aa5ed0de45363af2950846e3148df697",
@@ -17,5 +17,5 @@
       "synchronizedAt": "2026-08-17T16:49:27.552Z"
     }
   },
-  "synchronizedAt": "2026-12-07T01:55:58.817Z"
+  "synchronizedAt": "2026-12-07T11:42:25.645Z"
 }
