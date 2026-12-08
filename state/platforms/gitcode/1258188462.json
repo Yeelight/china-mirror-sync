@@ -4,7 +4,7 @@
   "repository": "ha_yeelight_dashboard",
   "platform": "gitcode",
   "refs": {
-    "refs/heads/main": "88ffaf475b612d7e10d402a6cdb502fb2cf90804",
+    "refs/heads/main": "27091fbf8c5b8f16d834e7c3ed159231e93f5c0c",
     "refs/tags/v0.1.0": "42c4f5be334e7812b552995a078b5aff6270f3e6",
     "refs/tags/v0.1.1": "893de8b9f6962f645c87674f8495439e1e75ef70",
     "refs/tags/v0.1.2": "0ac680b5aa5ed0de45363af2950846e3148df697",
@@ -17,5 +17,5 @@
       "synchronizedAt": "2026-07-16T05:02:16.709Z"
     }
   },
-  "synchronizedAt": "2026-12-07T11:42:13.186Z"
+  "synchronizedAt": "2026-12-08T02:12:17.203Z"
 }
