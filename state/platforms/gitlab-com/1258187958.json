@@ -4,7 +4,7 @@
   "repository": "ha_yeelight_pro",
   "platform": "gitlab-com",
   "refs": {
-    "refs/heads/main": "126a319c6266aa56fd2c15c27286aa8287481d3e",
+    "refs/heads/main": "34a87d8d7acfbdba5b71b832cd4505e1540761fd",
     "refs/tags/v1.0.0": "0eca3e2c318f43b37e26aab8d0f93f7b68255a16",
     "refs/tags/v1.0.1": "7d7efa17b7134355c822d90623c18439d43c3a36",
     "refs/tags/v1.0.2": "fce44c2a45798f54f64ed36cca1e26b8e7ec2d04",
@@ -31,5 +31,5 @@
       "synchronizedAt": "2026-12-10T04:16:19.595Z"
     }
   },
-  "synchronizedAt": "2026-12-14T01:02:53.276Z"
+  "synchronizedAt": "2026-12-14T15:46:02.135Z"
 }

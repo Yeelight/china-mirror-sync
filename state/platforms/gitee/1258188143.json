@@ -4,11 +4,11 @@
   "repository": "ha_yeelight_themes",
   "platform": "gitee",
   "refs": {
-    "refs/heads/main": "a0722071d82d01029f0856c5fb8f203ede52de57",
+    "refs/heads/main": "eecd62e18cab89827ef39a5cd80ab2c24ec64e17",
     "refs/tags/v1.0.0": "c3a7c5e6c8d28c98604b9f45651bc438d97626a7",
     "refs/tags/v1.0.1": "94c4328bc095e00f3992cb1f6fc7845b613ed4ab",
     "refs/tags/v1.0.2": "546cb6eb77597ab60414c029438daa8780a718cc"
   },
   "managedAssets": {},
-  "synchronizedAt": "2026-12-14T01:03:33.674Z"
+  "synchronizedAt": "2026-12-14T15:48:12.274Z"
 }
