@@ -4,11 +4,23 @@
   "repository": "ha_yeelight_themes",
   "platform": "gitee",
   "refs": {
-    "refs/heads/main": "eecd62e18cab89827ef39a5cd80ab2c24ec64e17",
+    "refs/heads/main": "caf3ef9b7bf0de33b845d2e71854076c5e6a0bea",
     "refs/tags/v1.0.0": "c3a7c5e6c8d28c98604b9f45651bc438d97626a7",
     "refs/tags/v1.0.1": "94c4328bc095e00f3992cb1f6fc7845b613ed4ab",
-    "refs/tags/v1.0.2": "546cb6eb77597ab60414c029438daa8780a718cc"
+    "refs/tags/v1.0.2": "546cb6eb77597ab60414c029438daa8780a718cc",
+    "refs/tags/v1.1.0": "1971b406048957401e5b8cdffbb93bca65b827d3"
   },
-  "managedAssets": {},
-  "synchronizedAt": "2026-12-14T15:48:12.274Z"
+  "managedAssets": {
+    "v1.1.0/yeelight.yaml": {
+      "size": 39364,
+      "sha256": "2e0b038e1a5f98834282ccb33c3758c9f38e11a528d225b4d452343de883ade8",
+      "synchronizedAt": "2026-12-15T12:49:13.570Z"
+    },
+    "v1.1.0/yeelight.yaml.sha256": {
+      "size": 80,
+      "sha256": "cf6c839a9a603abbb827d23659824f67a9bec9db0d05cfd13ab1378ed81282b8",
+      "synchronizedAt": "2026-12-15T12:49:14.382Z"
+    }
+  },
+  "synchronizedAt": "2026-12-15T12:49:14.382Z"
 }

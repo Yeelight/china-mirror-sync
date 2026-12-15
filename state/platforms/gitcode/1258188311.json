@@ -4,8 +4,15 @@
   "repository": "ha_yeelight_cards",
   "platform": "gitcode",
   "refs": {
-    "refs/heads/main": "5b6a5fb60e3d3a8120cff469c05f7038e5c9b0bc"
+    "refs/heads/main": "469248323d86db16c4f682183f000e67c66fc053",
+    "refs/tags/v0.1.0": "bfb1b707ae70d41e10185b9f832a3ef77d9a8d6d"
   },
-  "managedAssets": {},
-  "synchronizedAt": "2026-12-14T15:46:05.887Z"
+  "managedAssets": {
+    "v0.1.0/ha_yeelight_cards.js": {
+      "size": 120706,
+      "sha256": "ebcb6c9e5bcf9197563cdaa36c9955667ee402af0da3fc76fe1b9e779b90fa87",
+      "synchronizedAt": "2026-12-15T12:45:55.784Z"
+    }
+  },
+  "synchronizedAt": "2026-12-15T12:45:55.784Z"
 }

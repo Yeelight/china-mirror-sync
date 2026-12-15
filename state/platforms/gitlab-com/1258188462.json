@@ -4,19 +4,25 @@
   "repository": "ha_yeelight_dashboard",
   "platform": "gitlab-com",
   "refs": {
-    "refs/heads/main": "86801b15b698aa0881912eddbcd0b529535c197f",
+    "refs/heads/main": "f9b743f62a4d525e37914ded000aff691ea0fda2",
     "refs/tags/v0.1.0": "42c4f5be334e7812b552995a078b5aff6270f3e6",
     "refs/tags/v0.1.1": "893de8b9f6962f645c87674f8495439e1e75ef70",
     "refs/tags/v0.1.2": "0ac680b5aa5ed0de45363af2950846e3148df697",
     "refs/tags/v0.1.3": "39e34c18e5120b0fb7a96cd68757c8d6f6b7637e",
-    "refs/tags/v0.1.4": "124fa5cd2ded02f63be31f357a84cbd11576040d"
+    "refs/tags/v0.1.4": "124fa5cd2ded02f63be31f357a84cbd11576040d",
+    "refs/tags/v0.1.5": "9b3220aa862a03164db604677bc1b6d558f145b4"
   },
   "managedAssets": {
     "v0.1.3/ha_yeelight_dashboard.js": {
       "size": 400663,
       "sha256": "bfdb7649058635b02b31017c7d27ecc6113d5174015b6c31a0d55f33c76aec3b",
       "synchronizedAt": "2026-08-17T16:49:13.141Z"
+    },
+    "v0.1.5/yeelight_dashboard.zip": {
+      "size": 885963,
+      "sha256": "c8ca0e07a706e53c5bd40c6b6a2da23c6c0297565a15c6af58c9c53b3de1443e",
+      "synchronizedAt": "2026-12-15T12:45:47.524Z"
     }
   },
-  "synchronizedAt": "2026-12-14T15:45:58.090Z"
+  "synchronizedAt": "2026-12-15T12:45:47.524Z"
 }

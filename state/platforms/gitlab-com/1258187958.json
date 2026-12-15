@@ -4,7 +4,7 @@
   "repository": "ha_yeelight_pro",
   "platform": "gitlab-com",
   "refs": {
-    "refs/heads/main": "34a87d8d7acfbdba5b71b832cd4505e1540761fd",
+    "refs/heads/main": "5ea8fb9b89addf1fc48e570336de653af134c68d",
     "refs/tags/v1.0.0": "0eca3e2c318f43b37e26aab8d0f93f7b68255a16",
     "refs/tags/v1.0.1": "7d7efa17b7134355c822d90623c18439d43c3a36",
     "refs/tags/v1.0.2": "fce44c2a45798f54f64ed36cca1e26b8e7ec2d04",
@@ -12,7 +12,8 @@
     "refs/tags/v1.0.4": "b5e276821177a7e9826fd72db589d78f3ecb7a61",
     "refs/tags/v1.0.5": "b9a6a60e7586078dad5973e99d9d2dc1bc610c47",
     "refs/tags/v1.0.6": "6c206beea984a625dc63275a5ae877cf5d7b4497",
-    "refs/tags/v1.0.7": "126a319c6266aa56fd2c15c27286aa8287481d3e"
+    "refs/tags/v1.0.7": "126a319c6266aa56fd2c15c27286aa8287481d3e",
+    "refs/tags/v1.0.8": "3258c69fbb83e7c25dce1544e06e550d3ac8ed22"
   },
   "managedAssets": {
     "v1.0.5/yeelight_pro.zip": {
@@ -29,7 +30,12 @@
       "size": 810304,
       "sha256": "f1f54e043331ba19a7de30eea97107e7dfec4cbdcccf1fddf94fee593dc0759d",
       "synchronizedAt": "2026-12-10T04:16:19.595Z"
+    },
+    "v1.0.8/yeelight_pro.zip": {
+      "size": 815881,
+      "sha256": "a561ec1d1bb861d9cbf8dce51a17372939df81d39cefd27ab83164bd88e70194",
+      "synchronizedAt": "2026-12-15T12:45:57.049Z"
     }
   },
-  "synchronizedAt": "2026-12-14T15:46:02.135Z"
+  "synchronizedAt": "2026-12-15T12:45:57.049Z"
 }
