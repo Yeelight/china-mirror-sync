@@ -4,7 +4,8 @@
   "repository": "ha_yeelight_pro",
   "platform": "gitlab-com",
   "refs": {
-    "refs/heads/main": "80529bfb94e454284900575dce3f7aded7c6bc32",
+    "refs/heads/chingyeowp/upstream-lan-grouped-lights": "194ac3cefe891c8de62831151e4b85104d995035",
+    "refs/heads/main": "2c32323d4d9b4264c6bc82fd705cb78b118833ee",
     "refs/tags/v1.0.0": "0eca3e2c318f43b37e26aab8d0f93f7b68255a16",
     "refs/tags/v1.0.1": "7d7efa17b7134355c822d90623c18439d43c3a36",
     "refs/tags/v1.0.2": "fce44c2a45798f54f64ed36cca1e26b8e7ec2d04",
@@ -61,5 +62,5 @@
       "synchronizedAt": "2026-12-19T18:30:27.142Z"
     }
   },
-  "synchronizedAt": "2026-12-23T02:30:32.377Z"
+  "synchronizedAt": "2026-12-23T10:17:17.861Z"
 }
