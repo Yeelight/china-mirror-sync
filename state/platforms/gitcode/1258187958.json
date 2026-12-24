@@ -5,7 +5,7 @@
   "platform": "gitcode",
   "refs": {
     "refs/heads/chingyeowp/upstream-lan-grouped-lights": "194ac3cefe891c8de62831151e4b85104d995035",
-    "refs/heads/main": "2c32323d4d9b4264c6bc82fd705cb78b118833ee",
+    "refs/heads/main": "002f8839b49bba8807c4215fc6a142ce5098d1b1",
     "refs/tags/v1.0.0": "0eca3e2c318f43b37e26aab8d0f93f7b68255a16",
     "refs/tags/v1.0.1": "7d7efa17b7134355c822d90623c18439d43c3a36",
     "refs/tags/v1.0.2": "fce44c2a45798f54f64ed36cca1e26b8e7ec2d04",
@@ -18,7 +18,8 @@
     "refs/tags/v1.0.9": "3ba1d87749ea71b5d637953693987f133a0d8994",
     "refs/tags/v2.0.0": "1885979f39d49970e0b43a45551c02b7883925ac",
     "refs/tags/v2.0.1": "aa43e068b94bb02651d98a45c461d99688bfa538",
-    "refs/tags/v2.0.2": "3b1b9241461c03894687745c88907f7194ef1a20"
+    "refs/tags/v2.0.2": "3b1b9241461c03894687745c88907f7194ef1a20",
+    "refs/tags/v2.0.3": "1fb713878b89ef85be7c95a19f5f64ebd8b61c91"
   },
   "managedAssets": {
     "v1.0.5/yeelight_pro.zip": {
@@ -60,7 +61,12 @@
       "size": 853273,
       "sha256": "c7f1db21b349bb74e5c4e9458cc86f047872ba0084384a9453389b96ae9b9170",
       "synchronizedAt": "2026-12-19T18:30:53.136Z"
+    },
+    "v2.0.3/yeelight_pro.zip": {
+      "size": 854390,
+      "sha256": "b38cebe955bd50d07d8c7488a77f35ebf39ecb393ebb5c3869b4aead12f57697",
+      "synchronizedAt": "2026-12-24T03:23:46.441Z"
     }
   },
-  "synchronizedAt": "2026-12-23T23:07:36.530Z"
+  "synchronizedAt": "2026-12-24T03:23:46.441Z"
 }
