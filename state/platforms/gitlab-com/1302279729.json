@@ -5,8 +5,8 @@
   "platform": "gitlab-com",
   "refs": {
     "refs/heads/main": "ea2aeabfa35cc1b0b92b36efa6b44b5b597231d2",
-    "refs/heads/mirror-state": "f830868ae9a880051920d91eb1d90aa119758acf"
+    "refs/heads/mirror-state": "e2aebfcd2d2393b36f3102a38188bd7a188250de"
   },
   "managedAssets": {},
-  "synchronizedAt": "2026-12-27T02:38:49.410Z"
+  "synchronizedAt": "2026-12-27T10:26:10.894Z"
 }
